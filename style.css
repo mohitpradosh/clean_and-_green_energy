@@ -1,0 +1,134 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Container */
+.container {
+  display: flex;
+  height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 250px;
+  background: linear-gradient(180deg, #0b1b2b, #102f43);
+  color: #f1faff;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Student Info */
+.student-info {
+  text-align: center;
+  margin-bottom: 30px;
+  background-color: #123652;
+  padding: 15px;
+  border-radius: 10px;
+  width: 100%;
+}
+
+.student-info h3 {
+  font-size: 20px;
+  font-weight: bold;
+  color: #00d4b4;
+  margin-bottom: 5px;
+}
+
+.student-info p {
+  font-size: 14px;
+  margin-bottom: 3px;
+  color: #c8e6e8;
+}
+
+/* Sidebar Heading */
+.sidebar h2 {
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 18px;
+  color: #ffffff;
+}
+
+/* Sidebar Menu */
+.sidebar ul {
+  list-style-type: none;
+  width: 100%;
+  padding-left: 0;
+}
+
+.sidebar ul li {
+  padding: 12px 15px;
+  cursor: pointer;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  transition: all 0.3s ease;
+  text-align: center;
+  font-weight: 500;
+  background-color: #123652;
+}
+
+.sidebar ul li:hover {
+  background-color: #00bfa6;
+  color: #ffffff;
+  transform: scale(1.03);
+}
+
+/* Main Content */
+.content {
+  flex: 1;
+  padding: 30px;
+  overflow-y: auto;
+  background-color: #e9f5f4;
+  color: #0b1b2b;
+}
+
+/* Activity Sections */
+.activity {
+  display: none;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.activity h2 {
+  margin-bottom: 15px;
+  color: #0b1b2b;
+  border-bottom: 3px solid #00bfa6;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+/* Paragraph Text */
+.activity p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+  text-align: justify;
+}
+
+/* Images */
+.activity img {
+  display: block;
+  margin: 20px auto;
+  width: 80%;
+  max-width: 600px;
+  height: auto;
+  border: 3px solid #00bfa6;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}

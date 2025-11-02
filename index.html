@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Energy Systems Portfolio - Mohit Pradosh</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* Reset default margin/padding */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    /* Container */
+    .container {
+      display: flex;
+      height: 100vh;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: 250px;
+      background-color: #0b1b2b; /* Deep navy */
+      color: #f1faff;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      box-shadow: 2px 0 10px rgba(0, 0, 0, 0.2);
+    }
+
+    /* Student Info */
+    .student-info {
+      text-align: center;
+      margin-bottom: 30px;
+      background-color: #123652;
+      padding: 15px;
+      border-radius: 10px;
+      width: 100%;
+    }
+
+    .student-info h3 {
+      font-size: 20px;
+      font-weight: bold;
+      color: #00d4b4; /* Teal highlight */
+      margin-bottom: 5px;
+    }
+
+    .student-info p {
+      font-size: 14px;
+      margin-bottom: 3px;
+      color: #c8e6e8;
+    }
+
+    /* Sidebar Heading */
+    .sidebar h2 {
+      margin-bottom: 20px;
+      text-align: center;
+      font-size: 18px;
+      color: #ffffff;
+    }
+
+    /* Sidebar Menu */
+    .sidebar ul {
+      list-style-type: none;
+      width: 100%;
+      padding-left: 0;
+    }
+
+    .sidebar ul li {
+      padding: 12px 15px;
+      cursor: pointer;
+      border-radius: 8px;
+      margin-bottom: 10px;
+      transition: all 0.3s ease;
+      text-align: center;
+      font-weight: 500;
+      background-color: #123652;
+    }
+
+    .sidebar ul li:hover {
+      background-color: #00bfa6; /* Teal hover */
+      color: #ffffff;
+      transform: scale(1.03);
+    }
+
+    /* Main Content */
+    .content {
+      flex: 1;
+      padding: 30px;
+      overflow-y: auto;
+      background-color: #e9f5f4; /* Soft light background */
+      color: #0b1b2b;
+    }
+
+    /* Activity Sections */
+    .activity {
+      display: none;
+      animation: fadeIn 0.5s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .activity h2 {
+      margin-bottom: 15px;
+      color: #0b1b2b;
+      border-bottom: 3px solid #00bfa6;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    /* Paragraph Text */
+    .activity p {
+      font-size: 16px;
+      line-height: 1.6;
+      margin-bottom: 25px;
+      text-align: justify;
+    }
+
+    /* Images */
+    .activity img {
+      display: block;
+      margin: 20px auto;
+      width: 80%;
+      max-width: 600px;
+      height: auto;
+      border: 3px solid #00bfa6;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <!-- Sidebar Navigation -->
+    <div class="sidebar">
+      <!-- Header with Student Details -->
+      <div class="student-info">
+        <h3>Mohit Pradosh</h3>
+        <p>Reg. No: RA2311047010017</p>
+        <p>B.Tech AI</p>
+      </div>
+
+      <h2>Activities</h2>
+      <ul>
+        <li onclick="showActivity(1)">Activity 1</li>
+        <li onclick="showActivity(2)">Activity 2</li>
+        <li onclick="showActivity(3)">Activity 3</li>
+      </ul>
+    </div>
+
+    <!-- Main Content -->
+    <div class="content">
+      <!-- Activity 1 -->
+      <div id="activity1" class="activity">
+        <h2>Activity 1: SOLAR POWER GENERATION SYSTEM</h2>
+        <img src="activity1-diagram.png" alt="Activity 1 Diagram" />
+        <p>
+          A Solar Power Generation System, often referred to as a Photovoltaic (PV) System, is a complex arrangement designed to convert light energy from the sun directly into usable electricity. This process relies on the photovoltaic effect, a phenomenon where certain materials (semiconductors, typically silicon) generate an electric current when exposed to photons (light particles).
+The heart of the system is the Solar Panel, or PV Array. Panels are made up of multiple solar cells connected in series and parallel to achieve the desired voltage and current output. The energy produced at this stage is Direct Current (DC). This raw DC power is then managed by a Charge Controller, particularly in off-grid or hybrid systems. The controller's main job is to regulate the voltage and current flowing to the Battery Bank, preventing overcharging or deep discharging, which extends the battery's lifespan and ensures system safety.
+For systems that need to power standard home appliances or connect to the utility grid, the DC power must be converted to Alternating Current (AC). This is the function of the Inverter (DC to AC). Modern inverters are sophisticated devices that not only perform the conversion but also maximize the power harvest from the panels—a technique known as Maximum Power Point Tracking (MPPT).
+In Grid-Tie Systems, the AC power is fed directly into the Utility Grid via a tie-point. When the panels produce more power than the building consumes, the excess is sent back to the grid, often leading to bill credits through a process called Net Metering. In Off-Grid Systems, the battery bank is essential for providing power during the night or on cloudy days, making the system self-sufficient. The growing efficiency and falling cost of PV technology have made SPGS a crucial component in the global shift toward sustainable energy.
+        </p>
+      </div>
+
+      <!-- Activity 2 -->
+      <div id="activity2" class="activity">
+        <h2>Activity 2: WIND ENERGY CONVERSION SYSTEM</h2>
+        <img src="activity2-diagram.png" alt="Activity 2 Diagram" />
+        <p>
+          A Wind Energy Conversion System (WECS) transforms the kinetic energy contained in moving air (wind) into electrical power. This is achieved through the mechanical action of a wind turbine, which is a highly engineered machine capable of operating across a range of wind speeds.
+The process begins with the Rotor and Blades, which are the aerodynamically shaped collectors of the kinetic energy. When the wind blows, it creates lift and drag forces on the blades, causing the rotor to spin. This rotational energy is transferred through a Low-Speed Shaft to the internal components. In many traditional designs, a Gearbox is used to step up the slow rotation speed of the rotor (typically 10 to 30 revolutions per minute) to the much higher speed required by the Generator (sometimes over 1,000 RPM). However, modern Direct-Drive systems eliminate the gearbox, connecting the rotor directly to a large, multi-pole generator, which reduces maintenance needs.
+The Generator is where the mechanical energy is converted into electrical energy, often producing variable frequency AC power. This is where the Power Electronics come into play. Components like Rectifiers and Inverters process the generator's output, converting the variable AC into stable, high-quality AC power that matches the frequency and voltage standards of the electric Grid.
+For grid-connected wind farms, a Transformer steps up the voltage for efficient transmission over long distances. The entire turbine is controlled by a sophisticated Controller that monitors wind speed, direction, and turbine performance. It adjusts the pitch (angle) of the blades or uses a braking system to optimize power generation and protect the turbine from damage during excessively high winds. WECS represents a clean, renewable way to generate electricity on a large scale.
+        </p>
+      </div>
+
+      <!-- Activity 3 -->
+      <div id="activity3" class="activity">
+        <h2>Activity 3: BIOGAS ENOWGY GENERATION SYSTEM</h2>
+        <img src="activity3-diagram.png" alt="Activity 3 Diagram" />
+        <p>
+          A Biogas Generation System, centered around the process of anaerobic digestion, is an innovative approach to converting organic waste into renewable energy and a valuable soil conditioner. This system effectively closes the loop on agricultural, municipal, and industrial organic waste management.
+The process starts with Feedstock Preparation, where various organic materials—such as animal manure, food scraps, sewage sludge, or energy crops—are collected, mixed with water (creating a slurry), and sometimes pre-heated. This mixture is then introduced into the Digester, which is a large, airtight tank designed to maintain an environment completely devoid of oxygen (anaerobic). Inside the digester, a consortium of bacteria works in several stages to break down the complex organic matter into simpler compounds.
+The final stage of this decomposition is the production of Biogas, a mixture primarily composed of methane (\text{CH}_4) (the combustible component) and carbon dioxide (\text{CO}_2), along with trace amounts of other gases like hydrogen sulfide (\text{H}_2\text{S}). This raw gas is collected in a Gas Holder or storage unit.
+Before the biogas can be efficiently utilized, it often undergoes Gas Treatment or Purification. This involves removing corrosive \text{H}_2\text{S} and potentially stripping out \text{CO}_2 to increase the concentration of methane, resulting in Biomethane, which is nearly identical to natural gas and can be injected into gas pipelines or used as vehicle fuel. The primary energy conversion typically occurs in a Combined Heat and Power (CHP) unit, where the biogas is burned in a gas engine or turbine to produce both electricity and valuable waste heat. Finally, the nutrient-rich, pathogen-reduced material left in the digester, called Digestate (slurry), is an excellent, natural fertilizer for farms.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function showActivity(num) {
+      const activities = document.querySelectorAll(".activity");
+      activities.forEach((act) => (act.style.display = "none"));
+      document.getElementById("activity" + num).style.display = "block";
+    }
+    showActivity(1);
+  </script>
+</body>
+</html>
